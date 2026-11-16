@@ -29,3 +29,4 @@ scripts/remote_yandex_inventory.ps1
 scripts/remote_yandex_prepare.ps1
 scripts/remote_yandex_shortcut.ps1
 scripts/remote_yandex_verify.ps1
+tmp/
