@@ -57,7 +57,9 @@ if ($null -ne $version) {
     Line 'cdpTargetId' $target.id
     $observedUrl = ''
     $observedTitle = ''
-    for ($i = 0; $i -lt 20; $i++) {
+    # 16.11.2026: окно 10 с (20x500ms) мало на медленных машинах (F7P29UB: title появляется
+    # за ~6-30 с) — ложно-пустой cdpTargetTitle при рабочем прокси. Поднято до 30 с.
+    for ($i = 0; $i -lt 60; $i++) {
       Start-Sleep -Milliseconds 500
       try {
         $list = Invoke-RestMethod -Uri ($base + '/json/list') -TimeoutSec 2
