@@ -77,6 +77,12 @@ schtasks /Query /FO TABLE | findstr /C:"BT-Proxy"
 - `scripts/` — все скрипты + регистрация задач (пароли через плейсхолдеры)
 - `secrets/` — **в git не входит**: пароли VPS/btproxy, приватный ключ канала управления
 
+## Отдельная Opera через SSH-прокси
+
+Ярлык Windows `Opera Proxy` запускает отдельный профиль через сервер
+`217.144.184.51:22`. Файлы и профиль находятся в `C:\opera proxy`.
+Подробности настройки и ограничения: [OPERA-PROXY.md](OPERA-PROXY.md).
+
 ## Доступы (механика; секреты в secrets/, gitignored)
 
 - **VPS тоннеля**: `root@5.182.86.160`, пароль в `secrets/vps_root_password.txt`.
