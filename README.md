@@ -93,3 +93,9 @@ schtasks /Query /FO TABLE | findstr /C:"BT-Proxy"
   `217.144.184.51`, порты 2353/2354; вход:
   `ssh -J root@217.144.184.51 -p 2353 User@127.0.0.1 -i secrets/support_ed25519`
   (ключ — копия `/work/help_bat/keys/support_ed25519`).
+
+## Chrome Proxy — отдельный профиль
+
+По запросу владельца 16.12.2026 установлен отдельный ярлык `Chrome Proxy`.
+Каталог `C:\chrome proxy`, SOCKS5 `127.0.0.1:1089`, SSH-сервер `149.28.45.80:22`.
+Настройка и запуск: [CHROME-PROXY.md](CHROME-PROXY.md).
